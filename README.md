@@ -458,7 +458,13 @@ Stop calculating frame counts manually. This node handles the logic for you:
 <a name="zn-smart-flusher"></a>
 ## 🧹 ⧉ ZN Smart Flusher
 
-**ZN Smart Flusher** is an intelligent cache management node that optimizes how ComfyUI handles model memory. Instead of blindly clearing caches every execution, it detects **real conditioning changes** and performs a cleanup only when required, keeping models resident in memory whenever possible to maximize performance.
+Status: BETA / Experimental : not included in the Essential Suite<BR>
+**ZN Smart Flusher** is an intelligent cache management node that optimizes how ComfyUI handles model memory. Instead of blindly clearing caches every execution, it detects **real conditioning changes** and performs a cleanup only when required, keeping models resident in memory whenever possible to maximize performance.<BR>
+An experimental cache management utility originally developed to address a specific conditioning/cache issue in Z-Image workflows.
+Although the original issue appears to be resolved in current implementations, the node is retained for further testing and evaluation of its potential usefulness in other ComfyUI workflows.
+Availability: Not included in the default node registration.<BR>
+Purpose: Automatic cache cleanup based on conditioning changes, with optional VRAM monitoring and manual force-flush control.<BR>
+Recommendation: Use only when a specific workflow requires it. Unnecessary cache flushing may increase generation time.<BR>
 
 | Feature | Description |
 | :--- | :--- |
