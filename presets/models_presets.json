@@ -11,6 +11,7 @@
     "zero_negative": true,
     "negative_to_positive": true,
     "supports_guidance": false,
+    "auto_base_quality": false,
     "max_prompt_tokens": 384,
     "use_natural_language": true
   },

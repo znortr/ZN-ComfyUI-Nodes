@@ -921,8 +921,12 @@ class ZN_Adv_Prompt:
             style_lens_block = ""
 
         # Accessori
-        base_quality_block, base_quality_negative = \
-            self._build_base_quality_block(presets, weights, use_nl=False)
+        if model_cfg.get("auto_base_quality", True):
+            base_quality_block, base_quality_negative = \
+                self._build_base_quality_block(presets, weights, use_nl=False)
+        else:
+            base_quality_block = ""
+            base_quality_negative = ""
 
         lens_preset_block = self._build_lens_preset_block(
             presets, lens_preset, weights, use_nl=False
